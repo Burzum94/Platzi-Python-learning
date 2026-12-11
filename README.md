@@ -312,5 +312,5 @@ def listar_tareas() -> None:
 ---
 
 <p align="center">
-  <sub>Desarrollado con dedicación por Gonzalo Lizcano durante la Ruta de Aprendizaje de Python en Platzi • 2026</sub>
+  <sub>Desarrollado con dedicación por Gonzalo Lizcano durante la Ruta de Aprendizaje de Python en Platzi • 2025</sub>
 </p>
