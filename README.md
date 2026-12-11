@@ -1,6 +1,6 @@
 # 🐍 Platzi Python Learning — Fundamentos, Estructuras y POO
 
-> **Colección completa de ejercicios, módulos de aprendizaje, manejo de estructuras de datos, programación orientada a objetos (POO) y retos de lógica desarrollados en Platzi.**
+> **Colección completa de ejercicios, módulos de aprendizaje, manejo de estructuras de datos y retos de lógica desarrollados en Platzi.**
 
 ---
 
