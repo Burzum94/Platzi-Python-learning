@@ -15,52 +15,7 @@ Este repositorio guarda la consolidación práctica de conceptos fundamentales y
 * **Modularización y Abstracción:** Creación de funciones reutilizables, importación de módulos y clases en POO (`Funciones.py`, `Modulos.py`, `clases.py`).
 * **Resolución de Retos:** Aplicación práctica mediante scripts de desafíos algorítmicos (`Retos.py`, `Reto2.py`, `Reto3.py`).
 
----
-
-## 🗺️ 2. Ruta de aprendizaje e interacción
-
-```mermaid
-flowchart TD
-    classDef inicio fill:#2B547E,stroke:#488AC7,stroke-width:2px,color:#FFF;
-    classDef fund fill:#1F618D,stroke:#2980B9,stroke-width:2px,color:#FFF;
-    classDef control fill:#7D3C98,stroke:#8E44AD,stroke-width:2px,color:#FFF;
-    classDef datos fill:#27AE60,stroke:#2ECC71,stroke-width:2px,color:#FFF;
-    classDef oo fill:#D35400,stroke:#E67E22,stroke-width:2px,color:#FFF;
-    classDef retos fill:#C0392B,stroke:#E74C3C,stroke-width:2px,color:#FFF;
-
-    INICIO([🚀 Inicio: Platzi Python Learning]) :::inicio
-
-    INICIO --> MOD1[1. Fundamentos Básicos] :::fund
-    MOD1 --> F1[hola_mundo.py]
-    MOD1 --> F2[Variables.py]
-    MOD1 --> F3[Operadores.py]
-    MOD1 --> F4[strings.py]
-
-    MOD1 --> MOD2[2. Control de Flujo] :::control
-    MOD2 --> C1[condicionales.py]
-    MOD2 --> C2[Bucles.py]
-    MOD2 --> C3[Exceciones.py]
-
-    MOD2 --> MOD3[3. Estructuras de Datos] :::datos
-    MOD3 --> D1[Listas.py]
-    MOD3 --> D2[Tuplas.py]
-    MOD3 --> D3[Diccionarios.py]
-    MOD3 --> D4[Sets.py]
-
-    MOD3 --> MOD4[4. Modularidad y POO] :::oo
-    MOD4 --> O1[Funciones.py]
-    MOD4 --> O2[Modulos.py]
-    MOD4 --> O3[clases.py]
-
-    MOD4 --> MOD5[5. Retos Algorítmicos] :::retos
-    MOD5 --> R1[Retos.py]
-    MOD5 --> R2[Reto2.py]
-    MOD5 --> R3[Reto3.py]
-```
-
----
-
-## 📂 3. Catálogo estructurado de archivos del repositorio
+## 📂 2. Catálogo estructurado de archivos del repositorio
 
 | Archivo | Categoría | Descripción Técnica |
 | :--- | :--- | :--- |
@@ -84,7 +39,7 @@ flowchart TD
 
 ---
 
-## 💡 4. Módulos y Código Destacado
+## 💡 3. Módulos y Código Destacado
 
 <details open>
 <summary><b>1. 🐍 Manejo de Estructuras de Datos (`Listas.py`, `Diccionarios.py`, `Sets.py`)</b></summary>
@@ -173,7 +128,7 @@ print(f"Números pares filtrados: {pares}")
 
 ---
 
-## 💡 5. Retos de Lógica
+## 💡 4. Retos de Lógica
 
 <details open>
 <summary><b>💱 1. Conversor de Monedas Multidivisa</b></summary>
@@ -308,7 +263,7 @@ def listar_tareas() -> None:
 
 ---
 
-## ⚡ 6. Instrucciones de Ejecución
+## ⚡ 5. Instrucciones de Ejecución
 
 ### Prerrequisitos
 * Tener instalado **Python 3.10** o superior en tu sistema operativo.
@@ -340,7 +295,7 @@ def listar_tareas() -> None:
 
 ---
 
-## 🏆 7. Checklist de Logros y Proyección
+## 🏆 6. Checklist de Logros y Proyección
 
 - [x] **Variables y Tipos de Datos Primitivos** (`Variables.py`, `strings.py`)
 - [x] **Operadores y Expresiones Lógicas** (`Operadores.py`)
