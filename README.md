@@ -1,52 +1,179 @@
-# 🐍 Python Learning Journey — Platzi 🚀
+# 🐍 Platzi Python Learning — Fundamentos, Estructuras y POO
 
-> **Colección de ejercicios, retos de lógica y programas prácticos desarrollados durante mi ruta de aprendizaje de Python en Platzi.**
-
----
-
-## 📌 1. Sobre este Repositorio
-
-Bienvenido/a a mi repositorio personal de aprendizaje. Aquí guardo todos los algoritmos, retos de lógica y proyectos construidos durante la ruta de **Fundamentos de Python** y **Lógica de Programación** en **Platzi**.
-
-El objetivo es consolidar las bases del lenguaje a través de la resolución de problemas reales, aplicando buenas prácticas de código (**PEP 8**), modularización con funciones y manejo adecuado de estructuras de datos.
+> **Colección completa de ejercicios, módulos de aprendizaje, manejo de estructuras de datos, programación orientada a objetos (POO) y retos de lógica desarrollados en Platzi.**
 
 ---
 
-## 📂 2. Estructura del Repositorio
+## 📌 1. Sobre el repositorio
 
-```text
-platzi-python-learning/
-│
-├── 📁 01_fundamentos/           # Variables, tipos de datos y operadores
-│   ├── 01_variables.py
-│   ├── 02_tipos_de_datos.py
-│   ├── 03_operadores_aritmeticos.py
-│   └── 04_conversor_monedas.py
-│
-├── 📁 02_control_de_flujo/      # Condicionales (if/elif/else) y bucles (while/for)
-│   ├── 01_condicionales.py
-│   ├── 02_bucle_while.py
-│   ├── 03_bucle_for.py
-│   └── 04_juego_piedra_papel_tijera.py
-│
-├── 📁 03_estructuras_datos/     # Listas, tuplas, diccionarios y conjuntos (sets)
-│   ├── 01_listas_y_metodos.py
-│   ├── 02_tuplas_inmutables.py
-│   ├── 03_diccionarios.py
-│   └── 04_adivina_el_numero.py
-│
-├── 📁 04_funciones_y_modulos/    # Funciones, retornos, scope y módulos
-│   ├── 01_funciones_basicas.py
-│   ├── 02_generador_contrasenas.py
-│   └── 03_gestor_tareas_crud.py
-│
-│
-└── 📄 README.md
+Este repositorio guarda la consolidación práctica de conceptos fundamentales y avanzados del lenguaje **Python 3**. A través de scripts modulares guardados directamente en la raíz del proyecto, se explora desde la sintaxis básica e interpretación de tipos de datos, pasando por estructuras de control y colecciones complejas, hasta llegar a la modularización, tratamiento defensivo de errores y programación orientada a objetos.
+
+### 🌟 Pilares del Aprendizaje
+* **Fundamentos Sólidos:** Sintaxis limpia, variables, casting de tipos y manipulación de cadenas (`Variables.py`, `Operadores.py`, `strings.py`).
+* **Lógica y Control:** Estructuras condicionales y bucles de iteración `for` y `while` (`condicionales.py`, `Bucles.py`, `Exceciones.py`).
+* **Estructuras de Datos Nativas:** Colecciones (`Listas.py`, `Tuplas.py`, `Diccionarios.py` y `Sets.py`).
+* **Modularización y Abstracción:** Creación de funciones reutilizables, importación de módulos y clases en POO (`Funciones.py`, `Modulos.py`, `clases.py`).
+* **Resolución de Retos:** Aplicación práctica mediante scripts de desafíos algorítmicos (`Retos.py`, `Reto2.py`, `Reto3.py`).
+
+---
+
+## 🗺️ 2. Ruta de aprendizaje e interacción
+
+```mermaid
+flowchart TD
+    classDef inicio fill:#2B547E,stroke:#488AC7,stroke-width:2px,color:#FFF;
+    classDef fund fill:#1F618D,stroke:#2980B9,stroke-width:2px,color:#FFF;
+    classDef control fill:#7D3C98,stroke:#8E44AD,stroke-width:2px,color:#FFF;
+    classDef datos fill:#27AE60,stroke:#2ECC71,stroke-width:2px,color:#FFF;
+    classDef oo fill:#D35400,stroke:#E67E22,stroke-width:2px,color:#FFF;
+    classDef retos fill:#C0392B,stroke:#E74C3C,stroke-width:2px,color:#FFF;
+
+    INICIO([🚀 Inicio: Platzi Python Learning]) :::inicio
+
+    INICIO --> MOD1[1. Fundamentos Básicos] :::fund
+    MOD1 --> F1[hola_mundo.py]
+    MOD1 --> F2[Variables.py]
+    MOD1 --> F3[Operadores.py]
+    MOD1 --> F4[strings.py]
+
+    MOD1 --> MOD2[2. Control de Flujo] :::control
+    MOD2 --> C1[condicionales.py]
+    MOD2 --> C2[Bucles.py]
+    MOD2 --> C3[Exceciones.py]
+
+    MOD2 --> MOD3[3. Estructuras de Datos] :::datos
+    MOD3 --> D1[Listas.py]
+    MOD3 --> D2[Tuplas.py]
+    MOD3 --> D3[Diccionarios.py]
+    MOD3 --> D4[Sets.py]
+
+    MOD3 --> MOD4[4. Modularidad y POO] :::oo
+    MOD4 --> O1[Funciones.py]
+    MOD4 --> O2[Modulos.py]
+    MOD4 --> O3[clases.py]
+
+    MOD4 --> MOD5[5. Retos Algorítmicos] :::retos
+    MOD5 --> R1[Retos.py]
+    MOD5 --> R2[Reto2.py]
+    MOD5 --> R3[Reto3.py]
 ```
 
 ---
 
-## 💡 3. Proyectos Destacados y Retos de Lógica
+## 📂 3. Catálogo estructurado de archivos del repositorio
+
+| Archivo | Categoría | Descripción Técnica |
+| :--- | :--- | :--- |
+| 📄 `hola_mundo.py` | **Fundamentos** | Primer script de verificación del entorno e impresión estándar por consola. |
+| 📄 `Variables.py` | **Fundamentos** | Asignación de variables, ámbitos, convención de nombres y conversión de tipos (*casting*). |
+| 📄 `Operadores.py` | **Fundamentos** | Operadores aritméticos, de comparación (`==`, `!=`, `<`, `>`) y lógicos (`and`, `or`, `not`). |
+| 📄 `strings.py` | **Fundamentos** | Formateo de cadenas, concatenación, *indexing*, *slicing* y métodos nativos (`upper`, `lower`, `replace`). |
+| 📄 `condicionales.py` | **Control de Flujo** | Evaluaciones de toma de decisiones jerárquicas con estructuras `if`, `elif` y `else`. |
+| 📄 `Bucles.py` | **Control de Flujo** | Iteraciones definidas con `for` (recorriendo rangos y secuencias) e indefinidas con `while`. |
+| 📄 `Exceciones.py` | **Control de Flujo** | Manejo defensivo de errores y prevención de cierres inesperados usando bloques `try...except`. |
+| 📄 `Listas.py` | **Estructuras de Datos** | Arreglos dinámicos mutables, indexing, ordenamiento y métodos (`append`, `pop`, `insert`, `sort`). |
+| 📄 `Tuplas.py` | **Estructuras de Datos** | Secuencias inmutables de elementos de acceso rápido para protección de datos fijos. |
+| 📄 `Diccionarios.py` | **Estructuras de Datos** | Tablas hash clave-valor (`Dict`), búsqueda en O(1), métodos (`keys`, `values`, `items`). |
+| 📄 `Sets.py` | **Estructuras de Datos** | Conjuntos de elementos únicos no ordenados y operaciones matemáticas (`union`, `intersection`, `difference`). |
+| 📄 `Funciones.py` | **Modularidad** | Definición de subrutinas con `def`, parámetros por defecto, argumentos posicionales y retorno con `return`. |
+| 📄 `Modulos.py` | **Modularidad** | Reutilización de código mediante la importación de librerías nativas (`math`, `random`, `sys`). |
+| 📄 `clases.py` | **POO** | Paradigma Orientado a Objetos: Clases, método constructor `__init__`, atributos y métodos de instancia. |
+| 📄 `Retos.py` | **Algoritmos** | Primer conjunto de desafíos prácticos para afianzar el pensamiento lógico. |
+| 📄 `Reto2.py` | **Algoritmos** | Retos intermedios con combinación de condicionales y ciclos iterativos. |
+| 📄 `Reto3.py` | **Algoritmos** | Desafíos avanzados integrando estructuras de datos complejas y funciones. |
+
+---
+
+## 💡 4. Módulos y Código Destacado
+
+<details open>
+<summary><b>1. 🐍 Manejo de Estructuras de Datos (`Listas.py`, `Diccionarios.py`, `Sets.py`)</b></summary>
+<br>
+
+> **Descripción:** Ejemplo práctico del manejo mutable de elementos y la optimización de búsquedas con colecciones en Python.
+
+```python
+# --- 📌 Listas Mutables ---
+frutas = ["manzana", "banana", "cereza"]
+frutas.append("pera")
+print(f"Lista de frutas: {frutas}")
+
+# --- 📌 Diccionarios Clave-Valor ---
+estudiante = {
+    "nombre": "Gonzalo",
+    "curso": "Python Platzi",
+    "activo": True
+}
+print(f"Estudiante: {estudiante['nombre']} | Curso: {estudiante['curso']}")
+
+# --- 📌 Sets (Elementos Únicos sin Duplicados) ---
+numeros_unicos = {1, 2, 3, 3, 4, 4, 5}
+print(f"Set filtrado automáticamente: {numeros_unicos}") # {1, 2, 3, 4, 5}
+```
+</details>
+
+<details>
+<summary><b>2. ⚙️ Programación Orientada a Objetos (`clases.py`)</b></summary>
+<br>
+
+> **Descripción:** Encapsulamiento y creación de plantillas de objetos mediante la definición de clases y constructores.
+
+```python
+class Persona:
+    def __init__(self, nombre: str, edad: int):
+        self.nombre = nombre
+        self.edad = edad
+
+    def saludar(self) -> str:
+        return f"Hola, mi nombre es {self.nombre} y tengo {self.edad} años."
+
+# Instanciación de objetos
+usuario1 = Persona("Gonzalo", 30)
+print(usuario1.saludar())
+```
+</details>
+
+<details>
+<summary><b>3. 🛡️ Control Defensivo de Excepciones (`Exceciones.py`)</b></summary>
+<br>
+
+> **Descripción:** Captura elegante de errores de ejecución para asegurar la estabilidad del programa.
+
+```python
+def division_segura(a: float, b: float) -> float:
+    try:
+        resultado = a / b
+        return resultado
+    except ZeroDivisionError:
+        print("❌ Error: No se puede dividir entre cero.")
+        return 0.0
+    except TypeError:
+        print("❌ Error: Los valores ingresados deben ser numéricos.")
+        return 0.0
+
+print(division_segura(10, 2))
+print(division_segura(10, 0))
+```
+</details>
+
+<details>
+<summary><b>4. 🧩 Retos de Lógica Algorítmica (`Retos.py`, `Reto2.py`, `Reto3.py`)</b></summary>
+<br>
+
+> **Descripción:** Resolución de ejercicios prácticos para ejercitar la descomposición de problemas en pequeños bloques de código.
+
+```python
+# Ejemplo de iteración y filtrado condicional
+numeros = [12, 45, 78, 23, 56, 89, 90]
+pares = [n for n in numeros if n % 2 == 0]
+
+print(f"Números pares filtrados: {pares}")
+```
+</details>
+
+---
+
+## 💡 5. Retos de Lógica
 
 <details open>
 <summary><b>💱 1. Conversor de Monedas Multidivisa</b></summary>
@@ -121,7 +248,7 @@ while victorias_usuario < 2 and victorias_cpu < 2:
 </details>
 
 <details>
-<summary><b>🔐 4. Generador de Contraseñas Seguras</b></summary>
+<summary><b>🔐 3. Generador de Contraseñas Seguras</b></summary>
 <br>
 
 > **Descripción:** Genera contraseñas aleatorias robustas combinando mayúsculas, minúsculas, números y caracteres especiales mediante el módulo `random`.
@@ -155,7 +282,7 @@ if __name__ == '__main__':
 </details>
 
 <details>
-<summary><b>📋 5. Gestor de Tareas Interactivo (CLI CRUD)</b></summary>
+<summary><b>📋 4. Gestor de Tareas Interactivo (CLI CRUD)</b></summary>
 <br>
 
 > **Descripción:** Administración de tareas en memoria utilizando diccionarios y listas. Permite crear, listar y cambiar estados de tareas.
@@ -181,49 +308,54 @@ def listar_tareas() -> None:
 
 ---
 
-## 🛠️ 6. Tecnologías y Herramientas
-
-- **Lenguaje:** Python 3.10+
-- **Entorno de Desarrollo:** Visual Studio Code (VS Code)
-- **Control de Versiones:** Git & GitHub
-- **Plataforma Educativa:** Platzi
-
----
-
-## ⚡ 7. Cómo Ejecutar los Proyectos
+## ⚡ 6. Instrucciones de Ejecución
 
 ### Prerrequisitos
-Tener instalado **Python 3.10+** en tu equipo.
+* Tener instalado **Python 3.10** o superior en tu sistema operativo.
 
-### Ejecución en Consola
+### Comandos de Ejecución
 
-```bash
-# 1. Clona tu repositorio
-# git clone <https://github.com/Burzum94/Aprendiendo-python>
+1. **Clonar el repositorio:**
+   ```bash
+   git clone https://github.com/Burzum94/Platzi-Python-learning
+   ```
 
-# 2. Entra a la carpeta del proyecto
-# cd Platzi-Python-learning
+2. **Ingresar al directorio:**
+   ```bash
+   cd Platzi-Python-learning
+   ```
 
-# 3. Ejecuta cualquiera de los programas
-python Listas.py
-# En Windows (si utilizas el launcher nativo):
-py Listas.py
-```
+3. **Ejecutar cualquier script individual:**
+   ```bash
+   # En Linux / macOS:
+   python3 Listas.py
+   python3 clases.py
+   python3 Retos.py
+
+   # En Windows:
+   python Listas.py
+   # O usando el lanzador nativo de Windows:
+   py clases.py
+   ```
 
 ---
 
-## 🏆 8. Logros y Próximos Pasos
+## 🏆 7. Checklist de Logros y Proyección
 
-- [x] **Fundamentos de Programación & Sintaxis de Python**
-- [x] **Estructuras de Control de Flujo & Condicionales**
-- [x] **Colecciones de Datos (Listas, Tuplas, Diccionarios y Sets)**
-- [x] **Funciones, Modularización y Manejo de Errores**
-- [ ] **POO (Programación Orientada a Objetos) en Python**
-- [ ] **Manejo de Archivos (CSV, JSON, txt)**
-- [ ] **Entornos Virtuales (venv / pipenv) y Consumo de APIs REST**
+- [x] **Variables y Tipos de Datos Primitivos** (`Variables.py`, `strings.py`)
+- [x] **Operadores y Expresiones Lógicas** (`Operadores.py`)
+- [x] **Estructuras de Control Condicional e Iterativo** (`condicionales.py`, `Bucles.py`)
+- [x] **Manejo Defensivo de Excepciones** (`Exceciones.py`)
+- [x] **Dominio de Colecciones:** Listas, Tuplas, Diccionarios y Sets (`Listas.py`, `Tuplas.py`, `Diccionarios.py`, `Sets.py`)
+- [x] **Modularización mediante Funciones y Módulos** (`Funciones.py`, `Modulos.py`)
+- [x] **Fundamentos de Programación Orientada a Objetos (POO)** (`clases.py`)
+- [x] **Solución de Retos de Lógica Algorítmica** (`Retos.py`, `Reto2.py`, `Reto3.py`)
+- [ ] **Programación Avanzada POO (Herencia, Polimorfismo, Dunder Methods)**
+- [ ] **Manejo de Archivos (I/O) y Persistencia (CSV, JSON, SQLite)**
+- [ ] **Entornos Virtuales (`venv`) y Consumo de APIs RESTful (`requests`)**
 
 ---
 
 <p align="center">
-  <sub>Creado por Gonzalo Lizcano durante la Ruta de Python en <b>Platzi</b> • 2026</sub>
+  <sub>Desarrollado con dedicación por Gonzalo Lizcano durante la Ruta de Aprendizaje de Python en Platzi • 2026</sub>
 </p>
