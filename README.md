@@ -12,32 +12,7 @@ El objetivo es consolidar las bases del lenguaje a través de la resolución de 
 
 ---
 
-## 🗺️ 2. Ruta de Aprendizaje (Mapa Visual)
-
-```mermaid
-flowchart TD
-    classDef start fill:#121f3d,stroke:#98ca3f,stroke-width:2px,color:#fff;
-    classDef module fill:#1e293b,stroke:#38bdf8,stroke-width:2px,color:#fff;
-    classDef logic fill:#312e81,stroke:#818cf8,stroke-width:2px,color:#fff;
-    classDef project fill:#064e3b,stroke:#34d399,stroke-width:2px,color:#fff;
-
-    A[🚀 Inicio: Ruta Python Platzi] :::start --> B[📌 Módulo 1: Fundamentos & Sintaxis] :::module
-    B --> C[📌 Módulo 2: Estructuras de Control & Flujo] :::module
-    C --> D[📌 Módulo 3: Colecciones & Estructuras de Datos] :::module
-    D --> E[📌 Módulo 4: Funciones & Modularización] :::module
-
-    B --> P1[🎮 Mini-Proyecto 1: Conversor de Monedas] :::project
-    C --> P2[🎲 Mini-Proyecto 2: Juego Piedra, Papel o Tijera] :::project
-    D --> P3[🔢 Mini-Proyecto 3: Adivina el Número] :::project
-    E --> P4[🔐 Mini-Proyecto 4: Generador de Contraseñas] :::project
-    E --> P5[📋 Mini-Proyecto 5: Gestor de Tareas CLI CRUD] :::project
-
-    P1 & P2 & P3 & P4 & P5 --> F[🏆 Dominio de Lógica & Sintaxis Base] :::logic
-```
-
----
-
-## 📂 3. Estructura del Repositorio
+## 📂 2. Estructura del Repositorio
 
 ```text
 platzi-python-learning/
@@ -71,7 +46,7 @@ platzi-python-learning/
 
 ---
 
-## 💡 4. Proyectos Destacados y Retos de Lógica
+## 💡 3. Proyectos Destacados y Retos de Lógica
 
 <details open>
 <summary><b>💱 1. Conversor de Monedas Multidivisa</b></summary>
@@ -146,7 +121,7 @@ while victorias_usuario < 2 and victorias_cpu < 2:
 </details>
 
 <details>
-<summary><b>🔐 3. Generador de Contraseñas Seguras</b></summary>
+<summary><b>🔐 4. Generador de Contraseñas Seguras</b></summary>
 <br>
 
 > **Descripción:** Genera contraseñas aleatorias robustas combinando mayúsculas, minúsculas, números y caracteres especiales mediante el módulo `random`.
@@ -180,7 +155,7 @@ if __name__ == '__main__':
 </details>
 
 <details>
-<summary><b>📋 4. Gestor de Tareas Interactivo (CLI CRUD)</b></summary>
+<summary><b>📋 5. Gestor de Tareas Interactivo (CLI CRUD)</b></summary>
 <br>
 
 > **Descripción:** Administración de tareas en memoria utilizando diccionarios y listas. Permite crear, listar y cambiar estados de tareas.
@@ -206,7 +181,7 @@ def listar_tareas() -> None:
 
 ---
 
-## 🛠️ 5. Tecnologías y Herramientas
+## 🛠️ 6. Tecnologías y Herramientas
 
 - **Lenguaje:** Python 3.10+
 - **Entorno de Desarrollo:** Visual Studio Code (VS Code)
@@ -215,7 +190,7 @@ def listar_tareas() -> None:
 
 ---
 
-## ⚡ 6. Cómo Ejecutar los Proyectos
+## ⚡ 7. Cómo Ejecutar los Proyectos
 
 ### Prerrequisitos
 Tener instalado **Python 3.10+** en tu equipo.
@@ -237,7 +212,7 @@ py Listas.py
 
 ---
 
-## 🏆 7. Logros y Próximos Pasos
+## 🏆 8. Logros y Próximos Pasos
 
 - [x] **Fundamentos de Programación & Sintaxis de Python**
 - [x] **Estructuras de Control de Flujo & Condicionales**
